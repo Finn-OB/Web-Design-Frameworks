@@ -1,0 +1,17 @@
+{
+  "name": "web-design-frameworks-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "npx @tailwindcss/cli -i ./Web-Design-Frameworks-Project/docs/styles/app.css -o ./Web-Design-Frameworks-Project/docs/styles/app.built.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
